@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+python-dotenv
+ipykernel
+google
+google-genai
+langchain-google-vertexai
+langchain-google-genai
